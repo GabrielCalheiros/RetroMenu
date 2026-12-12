@@ -204,24 +204,37 @@ GitHub:      	https://github.com/20GotoTen/es-theme-retrofix
 <view name="system">
 	<image name="logo">
 		<linearSmooth>true</linearSmooth>		
-		<path>./${system.theme}/_inc/syslogo.svg</path>
-		<path ifSubset="artworkregion:JP">./${system.theme}/_inc/syslogo-jp.svg</path>
-		<path ifSubset="artworkregion:US">./${system.theme}/_inc/syslogo-us.svg</path>
-		<path ifSubset="artworkregion:EU">./${system.theme}/_inc/syslogo-eu.svg</path>
-		<path ifSubset="artworkregion:MIX">./${system.theme}/_inc/syslogo.svg</path>
-	</image>
-
-	<image name="mainlogo" extra="true">
-		<linearSmooth>true</linearSmooth>
-		<origin>0 1</origin>
-		<pos>0.28125 0.750185185185185</pos>
-		<maxSize>0.192708333333333 0.192708333333333</maxSize>
-		<zIndex>100</zIndex>	
+		<!--  <path>./${system.theme}/_inc/syslogo.svg</path>   -->
 		<path>./${system.theme}/_inc/mainlogo.svg</path>
 		<path ifSubset="artworkregion:JP">./${system.theme}/_inc/mainlogo-jp.svg</path>
 		<path ifSubset="artworkregion:US">./${system.theme}/_inc/mainlogo-us.svg</path>
 		<path ifSubset="artworkregion:EU">./${system.theme}/_inc/mainlogo-eu.svg</path>
 		<path ifSubset="artworkregion:MIX">./${system.theme}/_inc/mainlogo.svg</path>
+	</image>
+
+	<!--
+	<image name="systemInfo">
+	<linearSmooth>true</linearSmooth>
+	<origin>0 1</origin>
+	<path>./${system.theme}/_inc/system-info.svg</path>
+	<pos>0.28125 0.750185185185185</pos>
+	<maxSize>0.192708333333333 0.192708333333333</maxSize>
+	<zIndex>100</zIndex>
+	</image>
+	-->
+
+	<image name="mainlogo" extra="true">
+	<linearSmooth>true</linearSmooth>
+	<origin>0 1</origin>
+	<pos>0.28125 0.750185185185185</pos>
+	<maxSize>0.40 0.40 </maxSize>
+	<!-- <maxSize>0.192708333333333 0.192708333333333</maxSize> -->
+	<zIndex>100</zIndex>
+	<path>./${system.theme}/_inc/system-info.svg</path>
+	<path ifSubset="artworkregion:JP">./${system.theme}/_inc/mainlogo-jp.svg</path>
+	<path ifSubset="artworkregion:US">./${system.theme}/_inc/mainlogo-us.svg</path>
+	<path ifSubset="artworkregion:EU">./${system.theme}/_inc/mainlogo-eu.svg</path>
+	<path ifSubset="artworkregion:MIX">./${system.theme}/_inc/system-info.svg</path>
 	</image>
 
 	<image name="background" extra="true">

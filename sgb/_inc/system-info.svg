@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200"
+     height="260">
+
+    <text x="0" y="45"
+          font-family="Red Hat Display"
+          font-size="42"
+          fill="white"> Full System Name: Super Game Boy</text>
+
+    <text x="0" y="100"
+          font-family="Red Hat Display"
+          font-size="28"
+          fill="white">Release: 1994</text>
+
+    <text x="0" y="145"
+          font-family="Red Hat Display"
+          font-size="28"
+          fill="white">Generation: Fourth generation (the 16-bit era) </text>
+
+    <text x="0" y="190"
+          font-family="Red Hat Display"
+          font-size="28"
+          fill="white">Category: Home Console</text>
+
+    <text x="0" y="235"
+          font-family="Red Hat Display"
+          font-size="28"
+          fill="white">Manufacturer: Nintendo</text>
+
+</svg>

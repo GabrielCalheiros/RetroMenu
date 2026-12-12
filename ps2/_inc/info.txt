@@ -1,0 +1,4 @@
+<text name="systemInfo">
+<text>Released: 1983
+Category: Console</text>
+</text>
