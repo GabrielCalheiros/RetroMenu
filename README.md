@@ -1,3 +1,11 @@
+RetroMenu (Batocera 41 Fork of Retrofix)
+========================================
+
+> **Batocera 41 Customizations:** This repository is a customized fork of **Retrofix v2.0** adapted for Batocera 41 (`x86_64`), adding native media system themes (`movies`, `series`, `animations`, `documentaries`), updated vector logos, and automated `system-info.svg` generation (with `Installation` metadata) via [`batocera_configs_and_script`](https://github.com/GabrielCalheiros/batocera_configs_and_script).  
+> See [docs/batocera_customization.md](./docs/batocera_customization.md) for full details on the theme customizations, artwork mapping, companion scripts, and known system/alias gaps.
+
+---
+
 Retrofix - A theme for Batocera and RetoBat 5.25+
 ====================================================
 
